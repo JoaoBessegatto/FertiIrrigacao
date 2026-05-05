@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="oz_0">#FFFFFF</color>
+    <color name="oz_1">#FFFDE7</color>
+    <color name="oz_2">#FFF9C4</color>
+    <color name="oz_3">#FDD835</color>
+    <color name="oz_border">#1E4E8C</color>
+</resources>

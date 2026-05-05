@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E4F8A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_marginTop="16dp"
+            android:layout_height="140dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp">
+
+            <ImageView
+                android:id="@+id/imgLogo"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo" />
+
+        </FrameLayout>
+
+        <!-- TÍTULO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cadastro de Visita"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="#1E4E8C"
+            android:background="#FFFFFF"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- DADOS GERAIS -->
+
+        <!-- SISTEMA -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Dados Gerais"
+                android:textColor="#1E4E8C"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editCliente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Cliente"
+                android:inputType="textCapWords" />
+
+            <EditText
+                android:id="@+id/editPropriedade"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Propriedade"
+                android:inputType="textCapWords" />
+
+            <EditText
+                android:id="@+id/editResponsavel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Responsável"
+                android:inputType="textCapWords" />
+
+            <EditText
+                android:id="@+id/editData"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="Data" />
+
+            <EditText
+                android:id="@+id/editHora"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="Hora" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Informações do Sistema"
+                android:textStyle="bold"
+                android:textColor="#1E4E8C"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/editVolume"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Volume da caixa (m³)"
+                android:inputType="numberDecimal"/>
+
+            <EditText
+                android:id="@+id/editVazao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Vazão (m³/h)"
+                android:inputType="numberDecimal"/>
+
+            <EditText
+                android:id="@+id/editTempo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tempo em operação"
+                android:inputType="text"/>
+
+        </LinearLayout>
+
+        <!-- MEDIÇÃO - SAÍDA -->
+        <include layout="@layout/card_medicao_saida"/>
+
+        <!-- MEDIÇÃO - CAIXA -->
+        <include layout="@layout/card_medicao_caixa"/>
+
+        <!-- MEDIÇÃO - BARRA -->
+        <include layout="@layout/card_medicao_barra"/>
+
+        <!-- CONDIÇÃO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Condição Operacional"
+                android:textStyle="bold"
+                android:textColor="#1E4E8C"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioGroup
+                android:id="@+id/radioCondicao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/radioIdeal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ideal"/>
+
+                <RadioButton
+                    android:id="@+id/radioAtencao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Atenção"/>
+
+                <RadioButton
+                    android:id="@+id/radioAjuste"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ajuste necessário"/>
+
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <!-- OBSERVAÇÕES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Observações"
+                android:textStyle="bold"
+                android:textColor="#1E4E8C"/>
+
+            <EditText
+                android:id="@+id/editObs"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="Digite observações"
+                android:inputType="textMultiLine"/>
+
+        </LinearLayout>
+
+        <!-- BOTÃO -->
+        <Button
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Salvar Visita"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#1F7A3A"/>
+
+    </LinearLayout>
+
+</ScrollView>

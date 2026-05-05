@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# IDE (Android Studio / IntelliJ)
+.idea/
+*.iml
+
+# Caches
+.cxx/
+.externalNativeBuild/
+
+# Mac / Linux
+.DS_Store
+
+# Capturas
+captures/
+
+# Logs
+*.log
+
+# Keystore (IMPORTANTE - segurança)
+*.jks
+*.keystore
+
+# Generated files
+/bin/
+/out/
+
+# Proguard
+proguard/
+
+# Kotlin (mesmo não usando, prevenção)
+*.kotlin_module
