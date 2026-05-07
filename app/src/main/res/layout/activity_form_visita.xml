@@ -28,7 +28,7 @@
 
         </FrameLayout>
 
-        <!-- TÍTULO -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -41,9 +41,7 @@
             android:layout_marginTop="18dp"
             android:layout_marginBottom="10dp"/>
 
-        <!-- DADOS GERAIS -->
 
-        <!-- SISTEMA -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -138,16 +136,14 @@
 
         </LinearLayout>
 
-        <!-- MEDIÇÃO - SAÍDA -->
+
         <include layout="@layout/card_medicao_saida"/>
 
-        <!-- MEDIÇÃO - CAIXA -->
         <include layout="@layout/card_medicao_caixa"/>
 
-        <!-- MEDIÇÃO - BARRA -->
         <include layout="@layout/card_medicao_barra"/>
 
-        <!-- CONDIÇÃO -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -191,7 +187,6 @@
 
         </LinearLayout>
 
-        <!-- OBSERVAÇÕES -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -216,7 +211,15 @@
 
         </LinearLayout>
 
-        <!-- BOTÃO -->
+        <Button
+            android:id="@+id/btnVoltar"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Voltar"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2C2A2A"/>
+
         <Button
             android:id="@+id/btnSalvar"
             android:layout_width="match_parent"
